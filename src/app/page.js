@@ -1,65 +1,175 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    <main className="bg-[#FBF4ED] text-[#2F3E2B]">
+
+      {/* HERO SECTION */}
+      <section className="min-h-screen flex items-center border-b border-black/10">
+        <div className="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+
+          {/* LEFT CONTENT */}
+          <div>
+
+            {/* Eyebrow */}
+            <p className="text-[12px] uppercase tracking-[0.25em] text-[#6B775F] mb-6">
+              Therapy for adults · Santa Monica, CA
+            </p>
+
+            {/* Headline */}
+            <h1 className="max-w-xl text-[42px] md:text-[52px] xl:text-[60px]
+              font-semibold leading-[1.1] mb-8">
+              You don’t have to do<br />this alone.
+            </h1>
+
+            {/* Supporting copy */}
+            <div className="max-w-lg space-y-5 text-[17px] leading-[1.7] text-[#5F6B60]">
+              <p>
+                When anxiety, trauma, or burnout quietly take over,
+                even daily life can feel heavy and exhausting.
+              </p>
+              <p>
+                Therapy offers a grounded, supportive space to slow down,
+                reconnect with yourself, and begin healing at your own pace.
+              </p>
+            </div>
+
+            {/* CTAs */}
+            <div className="mt-14 flex flex-wrap gap-6">
+              <a
+                href="/about"
+                className="px-10 py-4 rounded-full
+                bg-[#2C3A2E] text-white text-sm font-medium
+                shadow-sm hover:bg-[#1F2A22] transition"
+              >
+                Meet Dr. Reynolds
+              </a>
+
+              <a
+                href="/services"
+                className="px-10 py-4 rounded-full
+                 bg-[#2C3A2E] text-white text-sm font-medium
+                shadow-sm hover:bg-[#1F2A22] transition"
+              >
+                View Services
+              </a>
+            </div>
+
+            
+
+            {/* Trust indicators */}
+            <div className="mt-16 grid grid-cols-2 gap-x-12 gap-y-5
+              text-[13px] text-[#6B775F]">
+              <span>Evidence-based care</span>
+              <span>Trauma-informed approach</span>
+              <span>In-person & telehealth</span>
+              <span>California licensed</span>
+            </div>
+
+          </div>
+
+          {/* RIGHT IMAGE */}
+          <div className="relative">
+            <div className="absolute -top-10 -right-10 w-64 h-64
+              bg-[#E6EBD9] rounded-full blur-3xl opacity-70" />
+
+            <img
+              src="therapy.jpg"
+              alt="Therapy session"
+              className="relative z-10 w-full h-[520px]
+              object-cover rounded-[2.5rem] shadow-lg"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+
         </div>
-      </main>
+      </section>
+{/* OFFICE & TELEHEALTH */}
+<section className="bg-[#FBF4ED] py-32 border-t border-black/10">
+  <div className="max-w-6xl mx-auto px-6">
+
+    {/* Header */}
+    <div className="max-w-3xl mb-20">
+      <p className="text-sm uppercase tracking-widest text-[#6B775F] mb-4">
+        In-Person & Telehealth
+      </p>
+
+      <h2 className="text-3xl md:text-4xl font-semibold text-[#2F3E2B] mb-6">
+        A calm, private space to feel at ease.
+      </h2>
+
+      <p className="text-[#5F6B55] text-lg leading-relaxed">
+        I offer both in-person therapy from my Santa Monica office and secure
+        telehealth sessions for clients throughout California. Each option is
+        designed to feel supportive, grounded, and accessible.
+      </p>
     </div>
+
+    {/* Content Grid */}
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
+
+      {/* Text */}
+      <div className="space-y-6 text-[#5F6B55] leading-relaxed text-lg">
+        <p>
+          My office is a quiet, private space with natural light and a comfortable,
+          uncluttered environment. Clients often share that the space itself helps
+          them slow down and feel more settled as soon as they arrive.
+        </p>
+
+        <p>
+          Telehealth sessions are available for adults located in California and
+          offer the same thoughtful, collaborative care — from the comfort of
+          your own home.
+        </p>
+
+        <ul className="space-y-3 text-base">
+          <li>• Santa Monica, CA office</li>
+          <li>• Secure, HIPAA-compliant telehealth</li>
+          <li>• California licensed psychologist</li>
+        </ul>
+      </div>
+
+      {/* Images */}
+      <div className="grid grid-cols-2 gap-6">
+        <img
+          src="/office1.jpeg"
+          alt="Therapy office interior"
+          className="rounded-2xl object-cover h-60 w-full"
+        />
+        <img
+          src="/office2.jpeg"
+          alt="Comfortable counseling space"
+          className="rounded-2xl object-cover h-60 w-full"
+        />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{/* FINAL CTA */}
+<section className="bg-[#2F3E2B] py-32 text-center text-[#FBF4ED]">
+  <div className="max-w-3xl mx-auto px-6">
+
+    <h2 className="text-3xl md:text-4xl font-semibold mb-6 leading-tight">
+      See if therapy feels like a good fit.
+    </h2>
+
+    <p className="text-lg text-[#E6E0D8] leading-relaxed mb-10">
+      Starting therapy can feel like a big step. A free consultation offers
+      space to ask questions, share what you’re looking for, and see if working
+      together feels right.
+    </p>
+
+    <a
+      href="/contact"
+      className="inline-flex items-center justify-center px-10 py-4 bg-[#C47A59]
+      text-white rounded-full font-medium text-lg hover:bg-[#B36B4C]
+      transition shadow-md"
+    >
+      Schedule a Free Consultation
+    </a>
+
+  </div>
+</section>
+
+    </main>
   );
 }
